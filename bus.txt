@@ -1,0 +1,7 @@
+Bus Details
+
+Bus Number: HP04AB2345
+Passenger Name: Sushil Joshi
+Source: Online
+Destination: Rampur 
+Ticket Price: 150rs
